@@ -1,0 +1,30 @@
+{
+  "name": "abyssal-reel",
+  "version": "1.0.2",
+  "private": true,
+  "description": "Abyssal Reel - YouTube Playables compliant deep-drop HTML5 fishing game",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 8080",
+    "preview:playables": "npm run build && vite preview --host 127.0.0.1 --port 8088 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "build:playgama": "tsc --noEmit && vite build --mode playgama",
+    "build:crazygames": "tsc --noEmit && vite build --mode crazygames",
+    "build:poki": "tsc --noEmit && vite build --mode poki",
+    "test": "vitest run",
+    "audit:bundle": "node scripts/audit-playables.mjs",
+    "package": "npm run build && npm run audit:bundle && node scripts/package-zip.mjs",
+    "package:playgama": "npm run build:playgama && node scripts/package-zip.mjs abyssal-reel-playgama.zip",
+    "package:crazygames": "npm run build:crazygames && node scripts/package-zip.mjs abyssal-reel-crazygames.zip",
+    "package:poki": "npm run build:poki && node scripts/package-zip.mjs abyssal-reel-poki.zip",
+    "package:all": "npm run package:playgama && npm run package:crazygames && npm run package:poki && npm run package"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  },
+  "dependencies": {
+    "@playgama/bridge": "^2.5.3"
+  }
+}
