@@ -2,8 +2,7 @@
 
 A deep-drop HTML5/Canvas fishing arcade game playable directly in desktop and mobile browsers — steer your hook past ocean hazards, catch 16 abyssal species across 4 sea zones, upgrade 6 vessels, and unlock Endless Abyss mode.
 
-**Play Now (Instant Browser Build):** https://shiheb.is-a.dev/abyssal-reel/
-**Also on Playgama:** https://playgama.ai/play/2hxljx2yoh3ug6
+**Play Live on Playgama:** https://playgama.ai/play/2hxljx2yoh3ug6
 
 ![Abyssal Reel Surface Harbor](screenshots/harbor.png)
 ![Abyssal Reel Deep Dive](screenshots/dive.png)
