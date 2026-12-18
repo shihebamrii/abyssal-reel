@@ -1,0 +1,17 @@
+{
+  "debug": false,
+  "disableLoadingLogo": true,
+  "game": {
+    "adaptToSafeArea": false
+  },
+  "advertisement": {
+    "minimumDelayBetweenInterstitial": 60,
+    "useAdvertisementErrorPopup": false
+  },
+  "leaderboards": [
+    {
+      "id": "best_depth",
+      "isMain": true
+    }
+  ]
+}
